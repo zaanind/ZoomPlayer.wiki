@@ -7,4 +7,4 @@ Get in touch with us if you have any questions or concerns about Zoom Player. We
 - Telegram: [@zaanind](https://t.me/zaanind)
 - Email: [zaanind@gmail.com](mailto:zaanind@gmail.com)
 
-## By Zoom.LK
+## Brought to you by by Zoom.LK
