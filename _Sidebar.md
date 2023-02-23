@@ -1,0 +1,10 @@
+## Contact Us
+
+Get in touch with us if you have any questions or concerns about Zoom Player. We're available on the following platforms:
+
+- Facebook: [@zaanind](https://www.facebook.com/zaanind)
+- Messenger: [@zaanind](https://www.messenger.com/t/zaanind)
+- Telegram: [@zaanind](https://t.me/zaanind)
+- Email: [contact@zaanind.com](mailto:contact@zaanind.com)
+
+## By Zoom.LK
