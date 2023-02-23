@@ -18,8 +18,8 @@ Zoom Player is a media player software that provides a variety of features and o
 
 
 **Troubleshooting:**
-* Playback/Control Issues and GUI and Display Issues
-[* Malware issue fix](https://github.com/zaanind/ZoomPlayer/wiki/Malware-Bug)
+* [Playback/Control Issues and GUI and Display Issues](https://github.com/zaanind/ZoomPlayer/wiki/Controls-and-Gui-Errors)
+* [ Malware issue fix](https://github.com/zaanind/ZoomPlayer/wiki/Malware-Bug)
 
 
 
