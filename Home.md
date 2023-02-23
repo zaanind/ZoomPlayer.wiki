@@ -6,7 +6,6 @@ Zoom Player is a media player software that provides a variety of features and o
 **Getting Started:**
 * Installation and Setup
 * Basic Controls and Navigation
-* Supported Formats and Codecs
 
 
 **Advanced Features:**
@@ -14,17 +13,15 @@ Zoom Player is a media player software that provides a variety of features and o
 * Customizable GUI Options
 * Customizable subtitle positions
 * Customizable subtitle style
-* shourtcuts for control
+* shortcuts for control
 
 
 **Troubleshooting:**
-* Playback and Control Issues
-* GUI and Display Issues
-* Subtitle and Audio Issues
+* Playback/Control Issues and GUI and Display Issues
+
 * Malware issue fix
 
 **Resources:**
-* User Manual and Guides
 * Community Forums and Support
 * Latest Updates and Releases
 
