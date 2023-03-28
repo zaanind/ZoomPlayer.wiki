@@ -4,7 +4,6 @@ We have received some reports from users experiencing issues with playback and p
 
 Firstly, we would like to clarify that Zoom Player only supports resolutions lower than 1152x864. If you are experiencing playback errors, please adjust your settings accordingly.
 
-Additionally, if you encounter an issue where the GUI options or video time counter are not running, we recommend pausing the video and resuming playback using the space shortcut or button.
 
 If you are still experiencing control errors, we have provided some shortcuts that may help you control the player:
 
